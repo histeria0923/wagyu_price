@@ -82,3 +82,6 @@ footer {
   border-radius: 0;
 }
  
+.card-title:hover {
+  font-size: 30px;
+}
